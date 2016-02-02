@@ -8,4 +8,4 @@
 6. https://docs.djangoproject.com/en/1.9/intro/tutorial06/
 7. https://docs.djangoproject.com/en/1.9/intro/tutorial07/
 
-![Git Cheatsheet](http://byte.kde.org/~zrusin/git/git-cheat-sheet-medium.png)
+![Git Cheatsheet](https://commons.lbl.gov/download/attachments/91948541/git_developer_cheatsheet.png?version=1&modificationDate=1367518484965&api=v2)
