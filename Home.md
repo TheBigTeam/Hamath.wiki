@@ -9,3 +9,6 @@
 7. https://docs.djangoproject.com/en/1.9/intro/tutorial07/
 
 ![Git Cheatsheet](https://commons.lbl.gov/download/attachments/91948541/git_developer_cheatsheet.png?version=1&modificationDate=1367518484965&api=v2)
+
+![Command Line Cheatsheet](https://www.git-tower.com/blog/content/posts/32-command-line-cheat-sheet/command-line-cheat-sheet-large01.png)
+
