@@ -7,3 +7,5 @@
 5. https://docs.djangoproject.com/en/1.9/intro/tutorial05/
 6. https://docs.djangoproject.com/en/1.9/intro/tutorial06/
 7. https://docs.djangoproject.com/en/1.9/intro/tutorial07/
+
+![Git Cheatsheet](http://byte.kde.org/~zrusin/git/git-cheat-sheet-medium.png)
