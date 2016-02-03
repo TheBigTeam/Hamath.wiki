@@ -1,6 +1,6 @@
 # Mac
 
-**virtualenv is a tool to create isolated Python environments.**
+**Description:** virtualenv is a tool to create isolated Python environments.
 
 *instruction link: http://docs.python-guide.org/en/latest/dev/virtualenvs/*
 
