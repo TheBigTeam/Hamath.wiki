@@ -12,3 +12,7 @@
 
 ![Command Line Cheatsheet](https://www.git-tower.com/blog/content/posts/32-command-line-cheat-sheet/command-line-cheat-sheet-large01.png)
 
+##Programming Resources
+[Free Programing Books](https://github.com/vhf/free-programming-books/blob/master/free-programming-books.md)
+
+[Javascript](https://github.com/vhf/free-programming-books/blob/master/free-programming-books.md#javascript)
