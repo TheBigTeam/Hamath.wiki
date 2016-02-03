@@ -13,3 +13,7 @@
 2. run ``brew doctor`` to ensure HomeBrew installed correctly
 
 3. brew install python 2.7.11
+
+# Windows
+
+**Follow Link:** *http://www.howtogeek.com/197947/how-to-install-python-on-windows/*
