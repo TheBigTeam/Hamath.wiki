@@ -14,4 +14,4 @@
 
 # Windows
 
-*instruction link: *
+*instruction link: http://www.tylerbutler.com/2012/05/how-to-install-python-pip-and-virtualenv-on-windows-with-powershell/*
