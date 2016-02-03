@@ -11,3 +11,4 @@
 ##Programming Resources
 * [Free Programing Books](https://github.com/vhf/free-programming-books/blob/master/free-programming-books.md)
    1. [Javascript](https://github.com/vhf/free-programming-books/blob/master/free-programming-books.md#javascript)
+  2. [Django](https://github.com/vhf/free-programming-books/blob/master/free-programming-books.md#django)
