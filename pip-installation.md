@@ -10,9 +10,6 @@ instruction link: *http://stackoverflow.com/questions/17271319/installing-pip-on
 
 **yeh you did it. You can check you version with ``pip --version``**
 
-***
-
-***
 
 # Windows
 
