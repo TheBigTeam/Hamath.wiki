@@ -8,11 +8,11 @@
 
 0. install the Xcode command line tools described here: *http://www.bloggure.info/work/installing-homebrew-without-xcode/*
 
-1. Enter this command into terminal: ``/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"``
+1. enter this command into terminal: ``/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"``
 
 2. run ``brew doctor`` to ensure HomeBrew installed correctly
 
-3. brew install python 2.7.11
+3. install python with brew: ```brew install python 2.7.11```
 
 ***
 
