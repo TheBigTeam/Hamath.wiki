@@ -6,7 +6,7 @@
 * *http://brew.sh/*
 * *http://www.howtogeek.com/211541/homebrew-for-os-x-easily-installs-desktop-apps-and-terminal-utilities/*
 
-0. install the Xcode command line tools described here: *http://www.bloggure.info/work/installing-homebrew-without-xcode/*
+0. install the Xcode command line tools described [**here**](http://www.bloggure.info/work/installing-homebrew-without-xcode/)
 
 1. enter this command into terminal: ``/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"``
 
