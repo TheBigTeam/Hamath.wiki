@@ -1,6 +1,6 @@
 # Mac
 
-**Description:** Homebrew is a package manager designed for installing UNIX tools and other open-source applications on Mac OS X. It will quickly download and install them, compiling them from source. For example, you could manage both a python 2.7.11 and python 3.5 interpreter without having to deal with build paths in you ``.bash_profile``
+**Description:** Homebrew is a package manager designed for installing UNIX tools and other open-source applications on Mac OS X. It will quickly download and install them, compiling them from source. For example, you could manage both a python 2.7.11 and python 3.5 interpreter without having to deal with build paths in your ``.bash_profile``
 
 *instruction links:*
 * *http://brew.sh/*
