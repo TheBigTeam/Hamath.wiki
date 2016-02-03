@@ -12,6 +12,10 @@
 
 4. Ensure virtualenv is installed by running: ```pip list```.
 
+*** 
+
+***
+
 # Windows
 
 *instruction link: http://www.tylerbutler.com/2012/05/how-to-install-python-pip-and-virtualenv-on-windows-with-powershell/*
