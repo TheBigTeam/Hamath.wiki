@@ -27,12 +27,6 @@ git pull origin master
 * *hamath*: is the class project
 * *mysite-example*: is django sample website described here: https://docs.djangoproject.com/en/1.9/intro/tutorial01/
 
-
-***
-
-***
-
-
 # Windows
 
 [**instruction link**](https://github.com/HawpT/BrainFloss/wiki/Setting-up-our-Workspace-for-Windows-10)
