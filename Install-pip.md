@@ -1,3 +1,11 @@
+# Mac
+
+**All you need to do is**
+
+``sudo easy_install pip``
+
+**yee you did it**
+
 # Windows
 
 instruction link: *http://stackoverflow.com/questions/4750806/how-do-i-install-pip-on-windows*
