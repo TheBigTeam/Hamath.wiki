@@ -1,10 +1,12 @@
 # Mac
 
+instruction link: *http://stackoverflow.com/questions/17271319/installing-pip-on-mac-os-x*
+
 **All you need to do is**
 
 ``sudo easy_install pip``
 
-**yee you did it**
+**yeh you did it. You can check you version with ``pip --version``**
 
 # Windows
 
