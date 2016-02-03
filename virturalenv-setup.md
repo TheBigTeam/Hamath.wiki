@@ -18,4 +18,4 @@
 
 # Windows
 
-*instruction link: http://www.tylerbutler.com/2012/05/how-to-install-python-pip-and-virtualenv-on-windows-with-powershell/*
+[**instruction link**](https://github.com/HawpT/BrainFloss/wiki/Setting-up-our-Workspace-for-Windows-10)
