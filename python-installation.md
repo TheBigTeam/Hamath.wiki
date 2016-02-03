@@ -20,4 +20,4 @@
 
 # Windows
 
-**Follow Link:** *http://www.howtogeek.com/197947/how-to-install-python-on-windows/*
+[**instruction link**](https://github.com/HawpT/BrainFloss/wiki/Setting-up-our-Workspace-for-Windows-10)
