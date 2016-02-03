@@ -1,4 +1,4 @@
-**Description: pip is a package management system used to install and manage software packages written in Python. Many packages can be found in the Python Package Index (PyPI)**
+**Description:** pip is a package management system used to install and manage software packages written in Python. Many packages can be found in the Python Package Index (PyPI)
 
 # Mac
 
