@@ -33,4 +33,4 @@ git pull origin master
 
 ![Git Cheatsheet](https://commons.lbl.gov/download/attachments/91948541/git_developer_cheatsheet.png?version=1&modificationDate=1367518484965&api=v2)
 
-![Windows Command Line Cheatsheet](http://simplyadvanced.net/blog/cheat-sheet-for-windows-command-prompt/)
+[Windows Command Line Cheatsheet](http://simplyadvanced.net/blog/cheat-sheet-for-windows-command-prompt/)
