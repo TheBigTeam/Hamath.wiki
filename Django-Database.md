@@ -1,0 +1,1 @@
+[helpful link](http://slash4.net/learn-django/day2.html)
