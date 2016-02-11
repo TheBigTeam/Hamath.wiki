@@ -1,5 +1,5 @@
 ## Release 1 objectives
-* Have webstite HTML finished
+* Have website HTML finished
 
 * Work environments set up
 
